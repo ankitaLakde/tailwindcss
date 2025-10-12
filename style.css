@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@theme{
+    --breakpoint-big:1300px;
+    --padding-10:100px;
+}
+/* @layer base{
+    h1{
+        font-size: 20px;
+    }
+    h2{
+        font-size: 50px;
+    }
+    h3{
+        font-size: 40px;
+    }
+} */
+ /* @layer base{
+    h1{
+        @apply text-3xl;
+    }
+    h2{
+        @apply text-8xl;
+    }
+    h3{
+        font-size: 40px;
+    }
+} */
+
+@layer components{
+    .btn-primary{
+        @apply bg-blue-600 text-white rounded p-2  
+    }
+}
